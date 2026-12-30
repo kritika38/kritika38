@@ -49,7 +49,7 @@ const kritika = {
 - 💼 Working as a **Software Developer Intern** in Bengaluru
 - 🔭 Building **SkillForge** — TF-IDF matching → supervised ML → NLP with spaCy
 - 📱 Building cross-platform apps with **Dart / Flutter**
-- 🧠 500+ hours of DSA — arrays, graphs, DP, system design fundamentals
+- 🧠 500+ of DSA — arrays, graphs, DP, system design fundamentals
 - 🌱 Deepening applied AI/ML and cloud fundamentals
 - 💬 Ask me about **Machine Learning, Python, Java, Flutter, DSA, SQL**
 
@@ -174,9 +174,9 @@ Maps hand gestures to native audio controls using live webcam input.
 
 | Platform | Problems Solved | Highlights |
 |:---:|:---:|:---:|
-| [**LeetCode**](https://leetcode.com/u/kritika_3/) | 183+ | 🔥 100-Day Streak, 50-Day Streak |
+| [**LeetCode**](https://leetcode.com/u/kritika_3/) | 183+ | 🔥 200-Day Streak, 100-Day Streak, 50-Day Streak |
 | [**GeeksforGeeks**](https://www.geeksforgeeks.org/profile/kritika_03) | 325+ | 🏅 Ranked Performer |
-| **Total** | **508+** | Consistent daily practice |
+| **Total** | **500+** | Consistent daily practice |
 
 </div>
 
